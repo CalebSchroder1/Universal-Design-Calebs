@@ -55,6 +55,11 @@
             outline-offset: 2px;
         }
 
+        /* Skip link target: receives focus without a visible box */
+        #main:focus {
+            outline: none;
+        }
+
         /* Layout structure */
         .container {
             max-width: 800px;
@@ -141,15 +146,20 @@
         .assignment-list {
             list-style: none;
             padding: 0;
-            margin: 0 0 2rem 0;
-        }
-
-        .assignment-list:last-child {
-            margin-bottom: 0;
+            margin: 0;
         }
 
         .assignment-list li {
             margin-bottom: 0.75rem;
+        }
+
+        .assignment-list li:last-child {
+            margin-bottom: 0;
+        }
+
+        /* Space between the two navigation lists */
+        nav + h2 {
+            margin-top: 2rem;
         }
 
         .assignment-list a {
@@ -211,7 +221,7 @@
             <p>Universal Design Class Website</p>
         </header>
 
-        <main id="main">
+        <main id="main" tabindex="-1">
             <!-- About Me Section -->
             <section id="about" aria-labelledby="about-heading">
                 <h2 id="about-heading">About Me</h2>
@@ -221,12 +231,12 @@
                             Howdy! I am a senior finishing up my degree in computer science and a minor in philosophy. Stoked for this class and learning how to make my coding more accessible to everybody!
                         </p>
                         <p>
-                            For hobbies I enjoy cycling, video games and reading. I have lived in Colorado for most of my life and definitley call this state home. The outdoors and nature have always been a perfect combo for what I like to do, plus I am huge fan of the city of Denver and Boulder.
+                            For hobbies I enjoy cycling, video games and reading. I have lived in Colorado for most of my life and definitely call this state home. The outdoors and nature have always been a perfect combo for what I like to do, plus I am a huge fan of the city of Denver and Boulder.
                         </p>
                     </div>
                     <figure>
                         <img src="images/IMG_4575.jpg" width="432" height="576"
-                            alt="an image of me">
+                            alt="Caleb hiking outdoors, smiling with his tongue sticking out, looking pretty tired">
                         <figcaption>An image of me hiking.</figcaption>
                     </figure>
                 </div>
@@ -238,16 +248,16 @@
                 <nav aria-label="Assignments">
                     <ul class="assignment-list">
                         <li>
-                            <a href="dragon-fruit.html">Lab 2: Dragon Fruit Site</a>
+                            <a href="dragon-fruit.html">Lab 2: Coding &amp; Posting a Web Page - The Basics</a>
                         </li>
                         <li>
                             <a href="table-forms-tab-screenreader.html">Lab 3: Tables, Forms, Tabbed Browsing, and Screen Reading</a>
                         </li>
                         <li>
-                            <a href="acessible-css-assigment.html">Lab 4: acessible css</a>
+                            <a href="acessible-css-assigment.html">Lab 4: Accessible CSS Layout</a>
                         </li>
                         <li>
-                            <a href="finalProject.html">Final Project</a>
+                            <a href="finalProject.html">Final Project: Universal Design Website</a>
                         </li>
                     </ul>
                 </nav>
